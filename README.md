@@ -38,7 +38,7 @@
 
 ---
 
-## 💻 Langues I mostly work with
+## 💻 Languages I work with 
 
 ### ⚙️ Systems & Low Level
 <p align="left">

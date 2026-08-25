@@ -31,14 +31,14 @@
 
 | Tool | Wofür ich es nutze |
 |:--|:--|
-| 🤖 **Claude** | Pair Programming, Refactoring, Ideen & Erklärungen |
-| 💙 **VS Code** | Daily Driver für Web, Scripting & alles Schnelle |
-| 🟣 **Visual Studio Community 2026** | C/C++ & C# Projekte, Debugging, Solutions |
-| 🔬 **IDA** | Disassembly, Reverse Engineering, Binaries verstehen |
+|  **Claude** | Pair Programming, Refactoring, Ideen & Erklärungen |
+|  **VS Code** | Daily Driver für Web, Scripting & alles Schnelle |
+|  **Visual Studio Community 2026** | C/C++ & C# Projekte, Debugging, Solutions |
+|  **IDA** | Disassembly, Reverse Engineering, Binaries verstehen |
 
 ---
 
-## 💻 Mein Tech-Stack
+## 💻 Langues I mostly work with
 
 ### ⚙️ Systems & Low Level
 <p align="left">
@@ -56,32 +56,3 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
-
----
-
-## 🎯 Aktueller Fokus
-
-```text
-🔥 C++ & C     ██████████░░░░░░░░░░  echtes Coden lernen, nicht nur vibe'n
-⚡ Rust        ████████░░░░░░░░░░░░  Ownership & Borrow Checker zähmen
-🌐 TS / JS     ███████████████░░░░░  Web-Projekte & Tooling
-🐍 Python      ████████████░░░░░░░░  Scripting, Automation, schnelle Ideen
-🔬 Reversing   ██████░░░░░░░░░░░░░░  IDA, Assembly, wie funktioniert das Ding?
-```
-
----
-
-## 🚦 Wie ich arbeite
-
-> 🎨 **Vibe Coding** → Idee rein, Claude an, ausprobieren, iterieren.
-> 🧱 **Echtes Coding** → Pointer, Memory, Compiler-Fehler, verstehen *warum* es funktioniert.
->
-> Ziel: beides kombinieren — schnell bauen **und** wissen was drunter passiert. 🧠✨
-
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Made%20with-☕%20%26%20💜-purple?style=for-the-badge" />
-</p>
-
-<p align="center"><i>„Erst vibe'n, dann verstehen." 🚀</i></p>

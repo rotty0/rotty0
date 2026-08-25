@@ -9,11 +9,11 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-| Tool | Wofür ich es nutze |
+| Tool | What I use it for |
 |:--|:--|
 |  **Claude** | Write Code ( Vibe Coding ) |
 |  **VS Code** | For simply editing Code |
-|  **Visual Studio Community 2026** | C/C++ & C# Projekte compilen |
+|  **Visual Studio Community 2026** | C / C++ & C# Projekte compilen |
 |  **IDA** | Disassembly, Reverse Engineering, Binaries verstehen |
 
 ---

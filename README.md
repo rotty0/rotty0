@@ -1,23 +1,3 @@
-<h1 align="center">👋 Hey, ich bin Elias!</h1>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Vibe%20Coder-💜-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Low%20Level-Enjoyer-000000?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-brightgreen?style=for-the-badge" />
-</p>
-
----
-
-## 🧠 Über mich
-
-- 🤖 Ich arbeite viel mit **Claude** als Coding-Partner
-- 🎧 Ich **vibe code** meistens — Flow > Boilerplate
-- 📚 Aber: ich will **echtes Coden** in **C++** und **C** richtig lernen 💪
-- 🔍 Reverse Engineering & Low-Level-Kram finde ich spannend
-- 🚀 Immer auf der Suche nach dem nächsten Projekt
-
----
-
 ## 🛠️ Meine Tools
 
 <p align="left">
@@ -31,9 +11,9 @@
 
 | Tool | Wofür ich es nutze |
 |:--|:--|
-|  **Claude** | Pair Programming, Refactoring, Ideen & Erklärungen |
-|  **VS Code** | Daily Driver für Web, Scripting & alles Schnelle |
-|  **Visual Studio Community 2026** | C/C++ & C# Projekte, Debugging, Solutions |
+|  **Claude** | Write Code ( Vibe Coding ) |
+|  **VS Code** | For simply editing Code |
+|  **Visual Studio Community 2026** | C/C++ & C# Projekte compilen |
 |  **IDA** | Disassembly, Reverse Engineering, Binaries verstehen |
 
 ---

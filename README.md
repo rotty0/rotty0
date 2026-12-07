@@ -14,7 +14,7 @@
 |  **Claude** | Write Code ( Vibe Coding ) |
 |  **VS Code** | For simply editing Code |
 |  **Visual Studio Community 2026** | C / C++ & C# |
-|  **IDA** | Disassembly, Reverse Engineering, Binaries verstehen |
+|  **IDA** | Disassembly and Reverse Engineering |
 
 ---
 
